@@ -483,10 +483,10 @@
   const popItems=['🌻','🌸','🤍','💛','🌼','🤍','🩷','🌷'];
   function spawnPop(){
     const s=document.createElement('span');
-    if(nickOn && Math.random()<.5){
+    if(nickOn && Math.random()<.8){
       s.textContent='ميورة القمورة'; s.className='phrase'; s.dir='rtl';
       s.style.fontSize=(.8+Math.random()*.35)+'rem';
-      s.style.left=(6+Math.random()*62)+'%';
+      s.style.left=(2+Math.random()*80)+'%';
     } else {
       s.textContent=popItems[Math.floor(Math.random()*popItems.length)];
       s.style.fontSize=(.8+Math.random()*.7)+'rem';
@@ -496,7 +496,7 @@
     pops.appendChild(s); setTimeout(()=>s.remove(),4800);
   }
   for(let i=0;i<3;i++) setTimeout(spawnPop,i*400);
-  setInterval(spawnPop,900);
+  setInterval(spawnPop,400);
 
   /* ================= audio ================= */
   const bgm=$('#bgm'), musicBtn=$('#musicBtn'), arrow=$('#musicArrow');
